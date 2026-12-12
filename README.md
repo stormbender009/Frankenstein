@@ -1,7 +1,5 @@
 # Frankenstein
 
-technically I would be Frankenstein and the code would more or less be my monster, but I like it the way it is.
-
-This python(?) program is just made of different snippets of code I found online and some self-made stuff cause why not.
+The idea is to make one or more programs out of parts of publicly available code, most likely written in python with parts of C++.
 
 THIS IS A WORK IN PROGRESS AND I AM AN AMATEUR AT PROGRAMMING.
